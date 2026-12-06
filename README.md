@@ -2,6 +2,8 @@
 
 An automated sales and delivery funnel for **«Claude для вчителів англійської: 5 днів практики»**, a recorded 5-day course for English teachers by **Comino Academy**.
 
+**Live site:** [claudecourse.cominoacademy.com](https://claudecourse.cominoacademy.com)
+
 Everything from the first ad click to the certificate runs without manual steps. A person sees an ad, pays, opens the Telegram bot and gets one lesson a day. After the course they take a short test, receive a PDF certificate and are asked for feedback. The course owner manages students, texts and lessons from a web admin panel.
 
 Built solo by **Mariia Bilous** (EFL methodologist, DELTA/CELTA) with AI coding tools.
@@ -129,9 +131,9 @@ PHP 8 (no framework) · JSON file storage with `flock` · Telegram Bot API (webh
 
 ## Other projects
 
-- **Boostabulary**: spaced-repetition vocabulary platform
-- **Comino ESL**: storefront for interactive lesson materials
-- **Zlatka Study Buddy**: Telegram bot for learning Bulgarian
+- **[Boostabulary](https://boostabulary.com)**: spaced-repetition vocabulary platform
+- **[Comino ESL](https://esl.cominoacademy.com)**: storefront for interactive lesson materials
+- **[Zlatka Study Buddy](https://aizlatka.com)**: Telegram bot for learning Bulgarian
 
 ## Author
 
